@@ -1,14 +1,3 @@
-<!--
-  Muhammad Hanzla — GitHub profile README  (repo: hanzi1037/hanzi1037)
-  Accent: #2DD4BF (teal) on #0d1117. Keep it consistent if you edit.
-
-  NOTE ON THE LINKEDIN BADGE: the long base64 blob is deliberate, not junk.
-  Simple Icons removed the linkedin / openai / pinecone logos over trademark
-  claims, so `logo=linkedin` now renders with NO icon on shields.io. The
-  base64 data-URI is an inlined SVG that restores it. Don't "tidy" it back
-  to logo=linkedin — it will silently lose the icon.
-  OpenAI and Pinecone are text-only chips for the same reason.
--->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:2dd4bf&height=180&section=header&text=Muhammad%20Hanzla&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Generative%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
 <div align="center">
@@ -181,3 +170,15 @@ based:     Lahore, Pakistan
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:0f766e,100:0d1117&height=100&section=footer" width="100%" />
+
+<!--
+  Muhammad Hanzla — GitHub profile README  (repo: hanzi1037/hanzi1037)
+  Accent: #2DD4BF (teal) on #0d1117. Keep it consistent if you edit.
+
+  NOTE ON THE LINKEDIN BADGE: the long base64 blob is deliberate, not junk.
+  Simple Icons removed the linkedin / openai / pinecone logos over trademark
+  claims, so `logo=linkedin` now renders with NO icon on shields.io. The
+  base64 data-URI is an inlined SVG that restores it. Don't "tidy" it back
+  to logo=linkedin — it will silently lose the icon.
+  OpenAI and Pinecone are text-only chips for the same reason.
+-->
