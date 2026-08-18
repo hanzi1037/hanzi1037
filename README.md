@@ -143,16 +143,27 @@ based:     Lahore, Pakistan
 
 ---
 
-## ◆ Activity
+<!--
+  ACTIVITY WIDGETS REMOVED — 18 Aug 2026. Reasons, so you don't re-add them blindly:
+
+  1. github-readme-stats.vercel.app returns DEPLOYMENT_PAUSED (503). The public
+     instance is down, not merely rate-limited. Only fix is self-hosting your own
+     fork on Vercel — see SETUP.md section 4.
+  2. github-readme-activity-graph.vercel.app is broken service-wide right now
+     ("Can't fetch any contribution") — it fails for high-activity accounts too,
+     so it is not about your username.
+  3. It is also redundant: GitHub already renders your real contribution graph
+     natively on your profile, directly beneath this README.
+  4. The streak card worked, but displayed "20 Total Contributions". Advertising
+     a low number to recruiters is worse than showing no number.
+
+  Re-enable once your commit volume actually supports it (e.g. after shipping the
+  OSS project). Paste back below, with a SELF-HOSTED stats URL:
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=hanzi1037&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=2DD4BF&text_color=8b949e&ring_color=2DD4BF" height="165" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=hanzi1037&hide_border=true&background=0d1117&stroke=161b22&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" height="165" alt="Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hanzi1037&hide_border=true&bg_color=0d1117&color=2DD4BF&line=2DD4BF&point=ffffff&area=true&area_color=0f766e" width="98%" alt="Contribution graph" />
-
 </div>
+-->
 
 ---
 
